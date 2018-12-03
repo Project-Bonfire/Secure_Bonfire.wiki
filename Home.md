@@ -1,7 +1,6 @@
 Welcome to the Secure Bonfire wiki!
 
 
-
 ### Synthesis results: 
 
 All the synthesis is done for 0.18 micro-m AMS library and Synopsys design vision at 200 MHz. 
@@ -20,3 +19,26 @@ the power consumption of the proposed methods and the baseline architecture has 
 |---|---|---|---|---|---|
 |Baseline      | 0.151      | 3.663     | 0.261    |  3.814  | -- |
 |CPRD Router   | 0.273      | 3.374     | 0.327    |  4.008  | 5% |
+
+
+### Rules for Publishing:
+
+In this work we use two repositories; one being the ongoing research repository which is private and another which is used to publish the code and results (this github repo). The following shows how we manage our publishing:
+```
+                                        new branch: o-----o--...
+                                                    |
+                  new branch: o----o--.....---o-----o------o
+                              |                            |
+  Private Repo    o---o...o---o- accepted--o               |
+                  ^           ^            |               |
+                  |       submission       |               |
+  ................|........................|...............|.....
+                  |                        |   new branch: o------->
+                  |                        |               |
+                  |            new branch: o---------------'
+  Github  Repo  --o------------------------'               V2.0
+                baseline                   V1.0
+                version
+```
+* We release each version on the git on a new branch. so we can update and publish patches.
+* Each release must have accompanied synthesis and power results.
