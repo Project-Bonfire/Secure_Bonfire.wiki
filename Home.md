@@ -7,7 +7,11 @@ This work targets the problem of DoS attacks on Network-on-Chip based System-on-
 3. ...
 
 ***
+### Publications
+The results of this work has been published in the following publications: 
+* “A Distributed DoS Detection Scheme for NoC-based MPSoCs”, Cesar G. Chaves, Siavoosh Payandeh Azad, Thomas Hollstein, Johanna Sepulveda, NorCAS 2018
 
+***
 ### Synthesis results: 
 
 All the synthesis is done for 0.18 micro-m AMS library and Synopsys design vision at 200 MHz. 
@@ -27,7 +31,7 @@ the power consumption of the proposed methods and the baseline architecture has 
 |Baseline      | 0.151      | 3.663     | 0.261    |  3.814  | -- |
 |CPRD Router   | 0.273      | 3.374     | 0.327    |  4.008  | 5% |
 
-
+***
 ## For Developers
 
 ### Rules for Publishing code and results:
