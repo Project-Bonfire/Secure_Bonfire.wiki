@@ -16,7 +16,7 @@ All the synthesis is done for 0.18 micro-m AMS library and Synopsys design visio
 
 the power consumption of the proposed methods and the baseline architecture has been evaluated for random uniform traffic with a packet injection rate of $0.01$ (without presence of attacker).
 
-|Version       | Switching  |  Internal | Leakage  |  Total  | Overhead |
+|Version       | Switching (mW)  |  Internal (mW) | Leakage (mW)  |  Total (mW)  | Overhead (%)|
 |---|---|---|---|---|---|
 |Baseline      | 0.151      | 3.663     | 0.261    |  3.814  | -- |
 |CPRD Router   | 0.273      | 3.374     | 0.327    |  4.008  | 5% |
