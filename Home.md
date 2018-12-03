@@ -1,5 +1,12 @@
-Welcome to the Secure Bonfire wiki!
+Welcome to the Secure Bonfire wiki! 
 
+This work targets the problem of DoS attacks on Network-on-Chip based System-on-Chips. So far the research has targeted the following topics:
+
+1. attacker's Collision Point Router Detection (CPRD) Published in NORCAS 2018
+2. ...
+3. ...
+
+***
 
 ### Synthesis results: 
 
@@ -21,7 +28,9 @@ the power consumption of the proposed methods and the baseline architecture has 
 |CPRD Router   | 0.273      | 3.374     | 0.327    |  4.008  | 5% |
 
 
-### Rules for Publishing:
+## For Developers
+
+### Rules for Publishing code and results:
 
 In this work we use two repositories; one being the ongoing research repository which is private and another which is used to publish the code and results (this github repo). The following shows how we manage our publishing:
 ```
@@ -40,5 +49,7 @@ In this work we use two repositories; one being the ongoing research repository 
                 baseline                   V1.0
                 version
 ```
-* We release each version on the git on a new branch. so we can update and publish patches.
+* Each research project is on a separate branch in the private repo.
+* The code for each project is published once the paper has been accepted. 
+* We release each version on github on a new branch (or as continuation of some previous branch). So we can update and publish patches.
 * Each release must have accompanied synthesis and power results.
