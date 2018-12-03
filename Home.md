@@ -2,7 +2,7 @@ Welcome to the Secure Bonfire wiki!
 
 This work targets the problem of DoS attacks on Network-on-Chip based System-on-Chips. So far the research has targeted the following topics:
 
-1. attacker's [Collision Point Router Detection (CPRD)](https://github.com/Project-Bonfire/Secure_Bonfire/wiki/CPRD)  Published in NORCAS 2018
+1. attacker's [Collision Point Router Detection (CPRD)](https://github.com/Project-Bonfire/Secure_Bonfire/wiki/CPRD) Published in NORCAS 2018
 2. ...
 3. ...
 
@@ -12,7 +12,7 @@ This work targets the problem of DoS attacks on Network-on-Chip based System-on-
 
 All the synthesis is done for 0.18 micro-m AMS library and Synopsys design vision at 200 MHz. 
 
-|Version   | Sequential  | Combinatorial | Total  |  Overhead | Critical Path Delay (ns)|
+|Version   | Sequential  | Combinatorial | Total  |  Overhead (%) | Critical Path Delay (ns)|
 |---|---|---|---|---|---|
 |Baseline      |  48378.7  | 42669.0  | 91047.8   | --    | 4.82 |
 |CPRD Router   |  52033.7  |  55129.9 | 107163.7  | 17.7  | 4.8  |
