@@ -43,8 +43,8 @@ In this work we use two repositories; one being the ongoing research repository 
   Private Repo    o---o...o---o- accepted--o               |
                   ^           ^            |               |
                   |       submission       |               |
-  ................|........................|...............v.....
-                  |                        |   new branch: o------->
+  ................|........................|...............v.......
+                  |                        |   new branch: o--->
                   |                        v               |
                   |            new branch: o---------------'
   Github  Repo  --o------------------------'               V2.0
