@@ -2,7 +2,7 @@ Welcome to the Secure Bonfire wiki!
 
 This work targets the problem of DoS attacks on Network-on-Chip based System-on-Chips. So far the research has targeted the following topics:
 
-1. attacker's Collision Point Router Detection (CPRD) Published in NORCAS 2018
+1. attacker's [Collision Point Router Detection (CPRD)](https://github.com/Project-Bonfire/Secure_Bonfire/wiki/CPRD)  Published in NORCAS 2018
 2. ...
 3. ...
 
