@@ -1,5 +1,7 @@
 Welcome to the Secure Bonfire wiki! 
 
+This is a collaborative work between three active groups from Frankfurt University of Applied Science, Technical University of Munich and Tallinn University of Technology.
+
 This work targets the problem of DoS attacks on Network-on-Chip based System-on-Chips. So far the research has targeted the following topics:
 
 1. attacker's [Collision Point Router Detection (CPRD)](https://github.com/Project-Bonfire/Secure_Bonfire/wiki/CPRD) Published in NORCAS 2018
