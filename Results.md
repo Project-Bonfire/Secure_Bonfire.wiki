@@ -1,4 +1,3 @@
-***
 ### Synthesis results: 
 
 All the synthesis is done for 0.18 micro-m AMS library and Synopsys design vision at 200 MHz. 
