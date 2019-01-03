@@ -6,6 +6,8 @@ This work targets the problem of DoS attacks on Network-on-Chip based System-on-
 
 1. attacker's [Collision Point Router Detection (CPRD)](https://github.com/Project-Bonfire/Secure_Bonfire/wiki/CPRD) Published in NORCAS 2018
 
+For comparative results pleas refer to [results](https://github.com/Project-Bonfire/Secure_Bonfire/wiki/Results) page.
+
 ***
 ### Publications
 The results of this work has been published in the following publications: 
