@@ -11,7 +11,7 @@ All the synthesis is done for 0.18 micro-m AMS library and Synopsys design visio
 
 ### Power results:
 
-the power consumption of the proposed methods and the baseline architecture has been evaluated for random uniform traffic with a packet injection rate of $0.01$ (without presence of attacker).
+the power consumption of the proposed methods and the baseline architecture has been evaluated for random uniform traffic with a packet injection rate of 0.01 (without presence of attacker).
 
 |Version       | Switching (mW)  |  Internal (mW) | Leakage (mW)  |  Total (mW)  | Overhead (%)|
 |---|---|---|---|---|---|
