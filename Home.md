@@ -6,10 +6,13 @@ This work targets the problem of DoS attacks on Network-on-Chip based System-on-
 
 1. attacker's [Collision Point Router Detection (CPRD)](https://github.com/Project-Bonfire/Secure_Bonfire/wiki/CPRD) Published in NORCAS 2018
 
+1. attacker's [Collision Point Direction Detection (CPDD)](https://github.com/Project-Bonfire/Secure_Bonfire/wiki/CPDD) Published in Journal of Low Power Electronics and Applications 2019
+
+
 For comparative results pleas refer to [results](https://github.com/Project-Bonfire/Secure_Bonfire/wiki/Results) page.
 
 ***
 ### Publications
 The results of this work has been published in the following publications: 
 * “A Distributed DoS Detection Scheme for NoC-based MPSoCs”, Cesar G. Chaves, Siavoosh Payandeh Azad, Thomas Hollstein, Johanna Sepulveda, NorCAS 2018
-
+* “DoS Attack Detection and Path Collision Localization in NoC-Based MPSoC Architectures”, Cesar Giovanni Chaves, Siavoosh Payandeh Azad, Thomas Hollstein and Johanna Sepúlveda,  Journal of Low Power Electronics and Applications 2019
