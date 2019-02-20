@@ -1,3 +1,8 @@
+
+### Project management:
+
+For tracking the project, adding new tasks etc. Please use [Project Board in Trello ](https://trello.com/b/tJoopAkb/dos-noc).
+
 ### Rules for Publishing code and results:
 
 In this work we use two repositories; one being the ongoing research repository which is private and another which is used to publish the code and results (this github repo). The following shows how we manage our publishing:
