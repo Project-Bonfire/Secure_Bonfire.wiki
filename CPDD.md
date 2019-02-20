@@ -1,0 +1,1 @@
+The main idea of this work is to detect the direction of the incoming and outgoing malicious traffic. To do so, the distributed monitors also register the outgoing requests from their own port and also the competing ports for the desired output port. 
