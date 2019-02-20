@@ -15,4 +15,5 @@ For comparative results pleas refer to [results](https://github.com/Project-Bonf
 ### Publications
 The results of this work has been published in the following publications: 
 * “A Distributed DoS Detection Scheme for NoC-based MPSoCs”, Cesar G. Chaves, Siavoosh Payandeh Azad, Thomas Hollstein, Johanna Sepulveda, NorCAS 2018
+* “Diagnosing DoS Attacks in NoC-based MPSoCs“, Cesar Giovanni Chaves, Siavoosh Payandeh Azad, Thomas Hollstein and Johanna Sepúlveda, TUZ 2018
 * “DoS Attack Detection and Path Collision Localization in NoC-Based MPSoC Architectures”, Cesar Giovanni Chaves, Siavoosh Payandeh Azad, Thomas Hollstein and Johanna Sepúlveda,  Journal of Low Power Electronics and Applications 2019
