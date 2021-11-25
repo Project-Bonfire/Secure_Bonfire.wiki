@@ -4,6 +4,8 @@ This is a collaborative work between three active groups from the Frankfurt Univ
 
 The Secure Bonfire is a branch of Project Bonfire that aims to abolish or mitigate some vulnerabilities of NoCs that could be leveraged by malicious users to disrupt the performance of the system. 
 
+[[/fig/packet_structure_v2_secure_bonfire.pdf|Packet Structure - Secure Bonfire]]
+
 Further releases target DoS attacks on Network-on-Chip-based System-on-Chips. So far the research has targeted the following topics:
 
 1. attacker's [Collision Point Router Detection (CPRD)](https://github.com/Project-Bonfire/Secure_Bonfire/wiki/CPRD) Published in NORCAS 2018
