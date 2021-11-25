@@ -2,9 +2,17 @@ Welcome to the Secure Bonfire wiki!
 
 This is a collaborative work between three active groups from the Frankfurt University of Applied Science, Technical University of Munich, and Tallinn University of Technology.
 
-The Secure Bonfire is a branch of Project Bonfire that aims to abolish or mitigate some vulnerabilities of NoCs that could be leveraged by malicious users to disrupt the performance of the system. 
+The Secure Bonfire is a branch of Project Bonfire that aims to abolish or mitigate some vulnerabilities of NoCs that could be leveraged by malicious users to disrupt the performance of a NoC-based MPSoC. 
+
+The main architectural difference between Bonfire and Secure Bonfire (Baseline) is the packet structure. Bonfire's packet structure can be seen [here](https://github.com/Project-Bonfire/Bonfire/wiki/Packet-format) and Secure Bonfire's packet structure bellow:
 
 [[/fig/packet_structure_v2_secure_bonfire.png|Packet Structure - Secure Bonfire]]
+
+The router architecture remained the same, Bonfire's architecture can be found [here](https://github.com/Project-Bonfire/Bonfire/wiki/Baseline-router) and Secure Bonfire's (simplified version) below: 
+
+[[/fig/router_architecture_secure_bonfire.png|Router Architecture - Secure Bonfire]]
+
+
 
 Further releases target DoS attacks on Network-on-Chip-based System-on-Chips. So far the research has targeted the following topics:
 
